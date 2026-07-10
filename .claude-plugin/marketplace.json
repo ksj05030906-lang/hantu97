@@ -254,6 +254,11 @@
       "description": "\"Extract YouTube video transcripts with metadata and save as Markdown to Obsidian vault. Use this skill when the user re"
     },
     {
+      "name": "zapier",
+      "source": "./zapier",
+      "description": "This skill should be used when triggering Zaps or connecting Claude Code to apps via Zapier's AI Actions/MCP integration. Use for queries like \"send this to Zapier\", \"trigger a Zap\", \"connect to Slack/Sheets/etc via Zapier\""
+    },
+    {
       "name": "zoom",
       "source": "./zoom",
       "description": "Create and manage Zoom meetings and access cloud recordings via the Zoom API. Use for queries like \"create a Zoom meetin"
